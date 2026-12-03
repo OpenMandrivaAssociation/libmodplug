@@ -8,7 +8,7 @@ Summary:	Modplug music player
 Name:		libmodplug
 Epoch:		1
 Version:	0.8.9.1
-Release:	%{?date:0.%{date}.}1
+Release:	%{?date:0.%{date}.}2
 License:	Public Domain
 Group:		Sound
 Url:		https://modplug-xmms.sourceforge.net/
